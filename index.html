@@ -1,0 +1,139 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prabh Dhindsa — RF &amp; Mixed-Signal Hardware</title>
+  <meta name="description" content="PCB projects, mixed-signal biosensors and RF hardware by Prabh Dhindsa in Ottawa, Canada.">
+  <meta name="theme-color" content="#fafaf8">
+  <link rel="icon" type="image/svg+xml" href="assets/p.svg">
+  <link rel="preload" as="image" href="assets/p.svg">
+  <link rel="preload" as="image" href="assets/rabh.svg">
+  <link rel="preload" as="image" href="assets/finaltop.png">
+  <script>
+    if ((!location.hash || location.hash === '#top') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('opening');
+      window.openingFallback = setTimeout(() => document.documentElement.classList.remove('opening'), 5500);
+    }
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body id="top">
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="replay-icon" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1.4 7M3 4v6h6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="orbit" viewBox="0 0 32 28"><path d="M9 11.5V7.3L16 3.6 23 7.3v4.2M9 7.3l7 3.8 7-3.8M16 11.1v4.3M5.5 12.1C3.8 13 2.8 14.2 2.8 15.5c0 3.5 5.9 6 13.2 6 7.3 0 13.2-2.5 13.2-6 0-1.3-1-2.5-2.7-3.4M12.4 18l3.6 3.5-4 3.4"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  </svg>
+
+  <div id="opening" aria-label="Prabh">
+    <div class="wash"></div>
+    <div class="lockup" aria-hidden="true">
+      <img class="p" src="assets/p.svg" alt="">
+      <div class="letters"><img src="assets/rabh.svg" alt=""></div>
+    </div>
+    <button class="skip mono" type="button">Skip Intro <svg><use href="#arrow"/></svg></button>
+  </div>
+
+  <div class="site">
+    <a class="jump" href="#work">Skip to Selected Work</a>
+    <header class="wrap bar">
+      <a href="#top" class="wordmark" aria-label="Prabh Dhindsa, Home"><img src="assets/p.svg" width="62" height="62" alt="Prabh"></a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="files/Prabh_Dhindsa_Resume.pdf" target="_blank" rel="noopener">Résumé <svg><use href="#out"/></svg></a>
+      </nav>
+      <a class="contact-link" href="#contact">Get in Touch <svg><use href="#out"/></svg></a>
+      <button class="menu" aria-label="Open Menu" aria-expanded="false" aria-controls="mobile-menu"><i></i><i></i></button>
+      <div id="mobile-menu" hidden>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="files/Prabh_Dhindsa_Resume.pdf" target="_blank" rel="noopener">Résumé <svg><use href="#out"/></svg></a>
+        <a href="#contact">Get in Touch <svg><use href="#out"/></svg></a>
+      </div>
+    </header>
+    <main>
+      <section class="wrap hero" aria-labelledby="name">
+        <div class="intro-copy">
+          <h1 id="name" aria-label="Prabh Dhindsa">PR<span>ABH</span><br>DHINDSA</h1>
+          <p>Electrical Engineer</p>
+        </div>
+        <div class="showcase" role="region" aria-roledescription="carousel" aria-label="Featured Boards">
+          <div class="stage">
+            <i class="cross tl"></i><i class="cross tr"></i><i class="cross bl"></i><i class="cross br"></i>
+            <button class="board-view" type="button" aria-label="View H2OM V3 Reader Project" aria-describedby="rotate-help">
+              <img class="feature" src="assets/finaltop.png" alt="" fetchpriority="high" draggable="false">
+              <canvas hidden aria-hidden="true"></canvas>
+            </button>
+            <span id="rotate-help" class="sr-only">Drag or use the arrow keys to rotate the board. Press Home to reset the view. Press Enter to open the project.</span>
+            <button class="orbit" hidden type="button" aria-label="Spin the Board" title="Drag to Rotate or Click Here to Spin">
+              <svg aria-hidden="true"><use href="#orbit"/></svg>
+            </button>
+          </div>
+          <div class="controls">
+            <div class="readout" aria-live="polite" aria-atomic="true">
+              <span class="mono counter">01 / 03</span>
+              <span id="board-name">H2OM V3 Reader</span>
+            </div>
+            <div class="arrows">
+              <button class="round back" type="button" data-step="-1" aria-label="Previous Featured Board"><svg><use href="#arrow"/></svg></button>
+              <button class="round" type="button" data-step="1" aria-label="Next Featured Board"><svg><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section work" id="work" aria-labelledby="work-title">
+        <div class="section-top">
+          <h2 id="work-title">Selected Work</h2>
+          <a class="underlink" href="files/Prabh_Dhindsa_PCB_Portfolio.pdf" target="_blank" rel="noopener">View PDF Portfolio <svg><use href="#out"/></svg></a>
+        </div>
+        <div id="projects"></div>
+        <noscript>My project photographs and test results are in the PDF portfolio above.</noscript>
+      </section>
+
+      <section id="about" class="wrap section split" aria-labelledby="about-title">
+        <div><h2 id="about-title">About Me</h2><p class="location mono"><svg><use href="#pin"/></svg> Ottawa, Canada</p></div>
+        <div class="bio">
+          <p>Hi, I’m Prabh, an electrical engineer who loves to build things.</p>
+          <p>Technology is moving faster than ever, and I want to be part of that momentum. I do my best work in environments where I can take ownership of ideas, experiment freely and turn them into working hardware as quickly as possible.</p>
+          <a class="underlink" href="files/Prabh_Dhindsa_Resume.pdf" target="_blank" rel="noopener">View Résumé <svg><use href="#out"/></svg></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="foot-heading mono"><span></span> Get in Touch</div>
+        <a class="email" href="mailto:prabhdhindsa@cmail.carleton.ca">prabhdhindsa@cmail.carleton.ca <svg><use href="#out"/></svg></a>
+        <div class="end">
+          <span>© Prabh Dhindsa</span>
+          <button id="replay"><svg><use href="#replay-icon"/></svg> Replay Intro</button>
+          <a href="#top">Back to Top <svg><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-body">
+      <div class="detail-bar"><span id="detail-type" class="mono"></span><button type="button" class="round" id="dismiss" aria-label="Close Project" autofocus><svg><use href="#close"/></svg></button></div>
+      <h2 id="detail-title"></h2>
+      <p id="detail-intro"></p>
+      <div class="detail-stage">
+        <button class="round back" data-frame="-1" aria-label="Previous Image"><svg><use href="#arrow"/></svg></button>
+        <img id="detail-image" alt="">
+        <button class="round" data-frame="1" aria-label="Next Image"><svg><use href="#arrow"/></svg></button>
+      </div>
+      <div class="detail-label" aria-live="polite"><span class="mono" id="detail-index"></span><strong id="frame-title"></strong></div>
+      <p id="frame-text"></p>
+      <a class="underlink" id="detail-link" target="_blank" rel="noopener">View in PDF Portfolio <svg><use href="#out"/></svg></a>
+    </div>
+  </dialog>
+</body>
+</html>
+
