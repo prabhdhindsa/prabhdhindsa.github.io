@@ -44,11 +44,10 @@ svg{display:block;width:1.2em;height:1.2em;stroke:currentColor;stroke-width:1.65
 .contact-link:hover svg,.underlink:hover svg,.email:hover svg{transform:translate(2px,-2px)}
 .menu,#mobile-menu{display:none}
 .hero{min-height:clamp(535px,min(75svh,53vw),820px);padding-block:clamp(48px,5vw,90px);display:grid;grid-template-columns:52% 41.5%;align-items:center;column-gap:6.5%;position:relative}
-.intro-copy{grid-area:1 / 2;font-family:Neue,"Helvetica Neue",Helvetica,Arial,sans-serif;padding-bottom:clamp(38px,4.3vw,66px)}
-h1{margin:0 0 0 -.049em;font-size:min(8vw,138px);font-weight:700;line-height:.94;letter-spacing:-.034em}
-#name{width:min-content;text-transform:uppercase}
-#name::first-line{letter-spacing:-.006em}
-.intro-copy p{font-size:clamp(21px,2.02vw,34px);font-weight:400;letter-spacing:-.03em;line-height:1.2;margin:clamp(16px,1.45vw,28px) 0 0;color:var(--quiet)}
+.intro-copy{grid-area:1 / 2;font-size:inherit;font-family:Neue,"Helvetica Neue",Helvetica,Arial,sans-serif;padding-bottom:clamp(38px,4.3vw,66px)}
+.person-name{display:block;width:min-content;text-transform:uppercase;margin:0 0 0 -.049em;font-size:min(8vw,138px);font-weight:700;line-height:.94;letter-spacing:-.034em}
+.person-name::first-line{letter-spacing:-.006em}
+.profession{display:block;font-size:clamp(21px,2.02vw,34px);font-weight:400;letter-spacing:-.03em;line-height:1.2;margin:clamp(16px,1.45vw,28px) 0 0;color:var(--quiet)}
 .round{display:grid;place-items:center;width:clamp(40px,3vw,52px);aspect-ratio:1;border:1px solid #bfc1b9;border-radius:50%;transition:color .2s,background .2s,border-color .2s;flex-shrink:0}
 .round svg{width:20px;height:20px}
 
@@ -151,8 +150,8 @@ dialog p{margin:13px 0 22px;line-height:1.5;color:var(--quiet);letter-spacing:-.
   #mobile-menu a{justify-content:space-between;font-size:22px;letter-spacing:-.04em;padding:13px 0}
   .hero{grid-template-columns:1fr;row-gap:38px;padding-block:44px 32px;min-height:0}
   .intro-copy{grid-area:1 / 1;padding-bottom:0}
-  h1{font-size:clamp(58px,18.1vw,103px)}
-  .intro-copy p{font-size:clamp(20px,5vw,26px);margin-top:13px}
+  .person-name{font-size:clamp(58px,18.1vw,103px)}
+  .profession{font-size:clamp(20px,5vw,26px);margin-top:13px}
   .showcase{grid-area:2 / 1;width:100%;max-width:570px;justify-self:center}
   .stage{aspect-ratio:1.51}
   .orbit{width:41px;height:41px;transform:translate(-50%,56%)}
